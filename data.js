@@ -1,0 +1,61 @@
+export const FIREBASE={apiKey:"AIzaSyB5IQY7Bic-q4UnuTMBXk31nL-ucJT2-7Y",authDomain:"skillo-55419.firebaseapp.com",projectId:"skillo-55419",storageBucket:"skillo-55419.firebasestorage.app",messagingSenderId:"357148564985",appId:"1:357148564985:web:c6228d26d26a0bb4ef7128"};
+export const G=["linear-gradient(135deg,#1d6fe0,#1aa0bf)","linear-gradient(135deg,#2f6ea8,#e8c84a)","linear-gradient(135deg,#8e44ad,#e8449a)","linear-gradient(135deg,#e67e22,#f5a623)","linear-gradient(135deg,#17a589,#2ecc71)","linear-gradient(135deg,#0b3a45,#2ecc71)"];
+const S=(id,label,g,cat,en,ar,sen,sar,price,rating,count,den,dar)=>({id,label,g,cat,title:{en,ar},seller:{en:sen,ar:sar},price,rating,count,desc:{en:den,ar:dar},status:"approved",kind:"service"});
+export const SEED=[
+S("cpp","C++",0,"lessons","C++ from zero to loops & functions","C++ من الصفر حتى الحلقات والدوال","Ahmed Samir","أحمد سمير",80,4.9,23,"Four one-hour sessions: syntax, conditions, loops, functions and arrays, with weekly practice problems.","أربع جلسات مدة كل منها ساعة: الصياغة والشروط والحلقات والدوال والمصفوفات مع تمارين أسبوعية."),
+S("python","Python",1,"lessons","Python basics for exams","أساسيات بايثون للامتحانات","Karim Khaled","كريم خالد",70,4.8,17,"Fast review of Python basics with past exam questions solved step by step.","مراجعة سريعة لأساسيات بايثون مع حل أسئلة امتحانات سابقة خطوة بخطوة."),
+S("design","Design",2,"design","Poster and logo design","تصميم بوستر وشعار","Omar Nabil","عمر نبيل",120,4.7,12,"Clean logos, posters and social media designs for your club or project.","شعارات وبوسترات وتصميمات سوشيال ميديا نظيفة لنادي أو مشروعك."),
+S("print","Print",3,"printing","Fast printing of reports","طباعة سريعة للتقارير","Hassan Adel","حسن عادل",15,4.6,31,"Color or black and white printing and binding, ready the same day.","طباعة ملونة أو أبيض وأسود مع تجليد، جاهزة في نفس اليوم."),
+S("math","Math",4,"lessons","Calculus 1 tutoring","شرح التفاضل والتكامل 1","Youssef Hany","يوسف هاني",90,4.9,19,"Weekly sessions, past-exam solving and summary sheets for engineering math.","جلسات أسبوعية وحل امتحانات سابقة وملخصات لرياضيات الهندسة."),
+S("web","Web",5,"lessons","Build your first web page","ابنِ أول صفحة ويب لك","Tarek Hossam","طارق حسام",100,4.8,9,"HTML, CSS and a little JavaScript: build and publish a real page in four sessions.","HTML وCSS وقليل من JavaScript: ابنِ وانشر صفحة حقيقية في أربع جلسات.")];
+export const COURSES=[
+{id:"c1",title:{en:"C++ from scratch",ar:"C++ من الصفر"},seller:{en:"Omar",ar:"عمر"},price:120},
+{id:"c2",title:{en:"Python for beginners",ar:"بايثون للمبتدئين"},seller:{en:"Karim",ar:"كريم"},price:90},
+{id:"c3",title:{en:"Design basics",ar:"أساسيات التصميم"},seller:{en:"Youssef",ar:"يوسف"},price:150}];
+export const REVIEWS=[{n:{en:"Mostafa Ali",ar:"مصطفى علي"},s:5,c:{en:"Clear and patient, helped me a lot.",ar:"شرح واضح وصبور وساعدني كتير."}},{n:{en:"Hany Ezz",ar:"هاني عز"},s:4,c:{en:"Good session, on time.",ar:"جلسة كويسة وفي الميعاد."}}];
+export const T={en:{
+nav:{home:"Home",services:"Services",courses:"Courses",requests:"Requests",top:"Top 10",topup:"Top up",earn:"My earnings",offer:"Offer a service",profile:"Profile",admin:"Admin",login:"Log in",signup:"Sign up",logout:"Log out"},
+lb:"عربي",pts:"points",bal:"Balance",demo:"Demo only: payments are simulated and no real money moves.",
+all:"All",lessons:"Lessons",design:"Design",printing:"Printing",search:"Search services...",
+browse:"Browse services",nores:"No services found.",back:"Back to services",reviews:"Reviews",reqsvc:"Request service",verified:"Verified student",
+hero1:"Pay with points, or earn them with a skill.",hero2:"Skillo is a student services marketplace for our campus. Offer what you are good at, request what you need, and earn points along the way.",
+stu:"students",done:"services done",cats:"categories",pop:"Popular this week",seeall:"See all",
+email:"University email",pass:"Password",pass2:"Confirm password",name:"Full name",li:"Log in",su:"Sign up",createacc:"Create account",
+newto:"New to Skillo?",have:"Already have an account?",wback:"Welcome back to Skillo",wtxt:"The campus marketplace where students swap services. Pay with points, or earn them with a skill.",
+e_name:"Please enter your name.",e_email:"Enter a valid university email.",e_pass:"Password must be at least 6 characters.",e_pass2:"Passwords do not match.",e_bad:"Wrong email or password.",e_exists:"This email is already registered.",
+e_det:"Tell us a bit more about what you need (at least 20 characters).",e_need:"Please log in first.",
+rq:"Request",rqsub:"Send the details to",send:"Send request",details:"Request details",rok:"Request sent. Status: waiting for the seller.",
+myreq:"My requests",status:"Status",service:"Service",date:"Date",pending:"Pending",approved:"Approved",rejected:"Rejected",transferred:"Transferred",
+top10:"Top 10 services",rank:"Rank",rating:"Rating",
+topupT:"Top up points",choose:"Choose points",method:"Payment method",transfer:"Transfer the amount to:",receipt:"Receipt file name (e.g. receipt.jpg)",submitTop:"Submit top-up request",
+e_rec:"Please enter the receipt file name.",topok:"Request received. Status: awaiting confirmation. Points will be added once the transfer is reviewed.",
+earnT:"My earnings as a seller",earned:"Points earned",wd:"Withdraw points",wdp:"Points to withdraw",recv:"Receive via",reqwd:"Request withdrawal",wdmin:"Minimum withdrawal is 100 points.",e_wd:"Enter at least 100 points, up to your earned points.",wdok:"Withdrawal request recorded. Status: transfer in progress.",hist:"Withdrawal history",
+coursesT:"Courses",lp:"Price in points",buy:"Buy with points",e_bal:"Not enough points. Top up first.",bought:"Purchased. Points were deducted.",
+offerT:"Offer a service",otitle:"Service title",ocat:"Category",oprice:"Price in points",odesc:"Description",osend:"Submit for approval",e_title:"Enter a title (at least 5 characters).",e_price:"Enter a price of 1 point or more.",e_desc:"Description must be at least 20 characters.",ook:"Submitted. The admin will review your service.",
+prof:"Profile",role:"Role",student:"Student",adm:"Admin",
+adminT:"Admin dashboard",users:"Users",active:"Active services",today:"Requests",circ:"Points in circulation",pendS:"Pending service approvals",wreq:"Withdrawal requests (points)",topreq:"Top-up requests",usersT:"Users",approve:"Approve",reject:"Reject",transfer_b:"Transfer",suspend:"Suspend",activate:"Activate",suspended:"Suspended",
+e_susp:"This account is suspended.",none:"Nothing here yet.",seller:"Seller",user:"User",amount:"Amount",
+nf:"Page not found"},
+ar:{
+nav:{home:"الرئيسية",services:"الخدمات",courses:"الكورسات",requests:"الطلبات",top:"أفضل 10",topup:"شحن النقاط",earn:"أرباحي",offer:"قدّم خدمة",profile:"الملف الشخصي",admin:"الأدمن",login:"تسجيل الدخول",signup:"إنشاء حساب",logout:"تسجيل الخروج"},
+lb:"English",pts:"نقطة",bal:"رصيدك",demo:"عرض تجريبي: الدفع محاكى ولا يتم تحويل فلوس حقيقية.",
+all:"الكل",lessons:"دروس",design:"تصميم",printing:"طباعة",search:"ابحث في الخدمات...",
+browse:"تصفح الخدمات",nores:"مفيش خدمات.",back:"الرجوع للخدمات",reviews:"التقييمات",reqsvc:"اطلب الخدمة",verified:"طالب موثّق",
+hero1:"ادفع بالنقاط، أو اكسبها بمهارتك.",hero2:"سكيلو سوق خدمات للطلبة في الجامعة. قدّم اللي بتتقنه، واطلب اللي محتاجه، واكسب نقاط.",
+stu:"طالب",done:"خدمة منفذة",cats:"تصنيفات",pop:"الأكثر طلبًا هذا الأسبوع",seeall:"عرض الكل",
+email:"الإيميل الجامعي",pass:"كلمة المرور",pass2:"تأكيد كلمة المرور",name:"الاسم بالكامل",li:"تسجيل الدخول",su:"إنشاء حساب",createacc:"إنشاء الحساب",
+newto:"جديد على سكيلو؟",have:"عندك حساب؟",wback:"أهلًا بعودتك إلى سكيلو",wtxt:"سوق الجامعة اللي الطلبة بيتبادلوا فيه الخدمات. ادفع بالنقاط أو اكسبها بمهارتك.",
+e_name:"من فضلك اكتب اسمك.",e_email:"اكتب إيميل جامعي صحيح.",e_pass:"كلمة المرور لازم تكون 6 حروف على الأقل.",e_pass2:"كلمتا المرور غير متطابقتين.",e_bad:"الإيميل أو كلمة المرور غلط.",e_exists:"الإيميل ده متسجل قبل كده.",
+e_det:"اكتب تفاصيل أكتر عن اللي محتاجه (20 حرف على الأقل).",e_need:"سجّل الدخول الأول.",
+rq:"طلب",rqsub:"ابعت التفاصيل إلى",send:"إرسال الطلب",details:"تفاصيل الطلب",rok:"تم إرسال الطلب. الحالة: في انتظار مقدم الخدمة.",
+myreq:"طلباتي",status:"الحالة",service:"الخدمة",date:"التاريخ",pending:"قيد الانتظار",approved:"موافق عليه",rejected:"مرفوض",transferred:"تم التحويل",
+top10:"أفضل 10 خدمات",rank:"الترتيب",rating:"التقييم",
+topupT:"شحن النقاط",choose:"اختر النقاط",method:"طريقة الدفع",transfer:"حوّل المبلغ إلى:",receipt:"اسم ملف الإيصال (مثال: receipt.jpg)",submitTop:"إرسال طلب الشحن",
+e_rec:"اكتب اسم ملف الإيصال.",topok:"تم استلام الطلب. الحالة: في انتظار التأكيد. هتتضاف النقاط بعد مراجعة التحويل.",
+earnT:"أرباحي كبائع",earned:"النقاط المكتسبة",wd:"سحب النقاط",wdp:"النقاط المراد سحبها",recv:"الاستلام عبر",reqwd:"طلب سحب",wdmin:"الحد الأدنى للسحب 100 نقطة.",e_wd:"اكتب 100 نقطة على الأقل وبحد أقصى نقاطك المكتسبة.",wdok:"تم تسجيل طلب السحب. الحالة: جاري التحويل.",hist:"سجل السحب",
+coursesT:"الكورسات",lp:"السعر بالنقاط",buy:"اشترِ بالنقاط",e_bal:"النقاط مش كفاية. اشحن الأول.",bought:"تم الشراء وخصم النقاط.",
+offerT:"قدّم خدمة",otitle:"عنوان الخدمة",ocat:"التصنيف",oprice:"السعر بالنقاط",odesc:"الوصف",osend:"إرسال للموافقة",e_title:"اكتب عنوان (5 حروف على الأقل).",e_price:"اكتب سعر نقطة واحدة أو أكتر.",e_desc:"الوصف لازم يكون 20 حرف على الأقل.",ook:"تم الإرسال. الأدمن هيراجع خدمتك.",
+prof:"الملف الشخصي",role:"الدور",student:"طالب",adm:"أدمن",
+adminT:"لوحة الأدمن",users:"المستخدمين",active:"الخدمات النشطة",today:"الطلبات",circ:"النقاط المتداولة",pendS:"خدمات في انتظار الموافقة",wreq:"طلبات سحب النقاط",topreq:"طلبات الشحن",usersT:"المستخدمين",approve:"موافقة",reject:"رفض",transfer_b:"تحويل",suspend:"إيقاف",activate:"تفعيل",suspended:"موقوف",
+e_susp:"الحساب ده موقوف.",none:"لسه مفيش حاجة هنا.",seller:"البائع",user:"المستخدم",amount:"المبلغ",
+nf:"الصفحة غير موجودة"}};
